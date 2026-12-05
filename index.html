@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101322"><title>ÇAĞBAŞ • Merkezi Yönetim</title>
+<link rel="stylesheet" href="./assets/app.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar">
+  <a class="brand" href="#"><span class="brand-mark">Ç</span><span><b>ÇAĞBAŞ</b><small>MERKEZİ YÖNETİM</small></span></a>
+  <div class="side-label">ÇALIŞMA ALANI</div>
+  <button class="nav-item active" data-view="overview"><span>◫</span> Genel Bakış</button>
+  <button class="nav-item" data-view="projects"><span>▦</span> Projeler</button>
+  <button class="nav-item" data-view="github"><span>⌘</span> GitHub</button>
+  <button class="nav-item" data-view="cloudflare"><span>☁</span> Cloudflare</button>
+  <button class="nav-item" data-view="pages"><span>▤</span> Sayfa Yönetimi</button>
+  <button class="nav-item" data-view="remote"><span>◉</span> Uzaktan Kontrol</button>
+  <div class="side-bottom"><span class="status-dot"></span> Merkezi kontrol alanı <small>Tek yönetici</small></div>
+</aside>
+<main class="main">
+<header class="topbar"><div><span class="eyebrow">ÇAĞBAŞ CONTROL CENTER</span><h1 id="page-title">Genel Bakış</h1></div><div class="top-actions"><span class="connection"><i></i> Bağlantılar yapılandırılmadı</span><div class="avatar">B</div></div></header>
+<section id="view" class="view">
+  <div class="welcome"><div><span class="eyebrow">MERKEZİ KONTROL PANELİ</span><h2>Tüm projelerin tek merkezde.</h2><p>Web sitelerini, uygulamalarını, kaynak kodlarını ve yayın altyapısını buradan takip et.</p></div><div class="welcome-mark">ÇAĞBAŞ<span>CONTROL</span></div></div>
+  <div class="stats">
+    <article class="stat"><span>Toplam proje</span><strong id="project-count">0</strong><small>Henüz proje eklenmedi</small></article>
+    <article class="stat"><span>GitHub bağlantısı</span><strong>—</strong><small>Kurulum bekliyor</small></article>
+    <article class="stat"><span>Cloudflare bağlantısı</span><strong>—</strong><small>Kurulum bekliyor</small></article>
+    <article class="stat"><span>Uzaktan kontrol</span><strong>Hazır değil</strong><small>İstemci lisans kontrolü gerekli</small></article>
+  </div>
+  <div class="section-head"><div><span class="eyebrow">YÖNETİM</span><h3>Kontrol merkezleri</h3></div></div>
+  <div class="cards">
+    <article class="module-card"><div class="module-icon purple">⌘</div><h3>GitHub</h3><p>Depoları, dalları, dosyaları ve son kod değişikliklerini incele.</p><button data-go="github">GitHub alanını aç <b>↗</b></button></article>
+    <article class="module-card"><div class="module-icon blue">☁</div><h3>Cloudflare</h3><p>Pages, Workers, D1 veritabanları ve yayın durumlarını görüntüle.</p><button data-go="cloudflare">Cloudflare alanını aç <b>↗</b></button></article>
+    <article class="module-card"><div class="module-icon green">▤</div><h3>Site içerikleri</h3><p>Kendi sitene kod yazmadan sayfa ve içerik ekleme alanı.</p><button data-go="pages">Sayfa yönetimini aç <b>↗</b></button></article>
+    <article class="module-card"><div class="module-icon orange">◉</div><h3>Uzaktan kontrol</h3><p>Uygulama lisans durumu, kilitleme ve yeniden etkinleştirme.</p><button data-go="remote">Uzaktan kontrolü aç <b>↗</b></button></article>
+  </div>
+  <div class="notice"><b>Güvenlik notu</b><span>GitHub ve Cloudflare erişim anahtarları tarayıcıya konulmayacak. Entegrasyonlar güvenli sunucu tarafında tutulacak. Silme işlemleri ayrıca onay ve işlem kaydı gerektirecek.</span></div>
+</section>
+<footer>ÇAĞBAŞ Merkezi Yönetim <span>•</span> Bağımsız yönetim uygulaması</footer>
+</main>
+</div>
+<script src="./assets/app.js"></script>
+</body></html>
